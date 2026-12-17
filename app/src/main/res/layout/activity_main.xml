@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#C9893B" android:gravity="center" android:orientation="vertical">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="ⵣ ZARIO ⵣ" android:textColor="#3B1F0A"
+        android:textSize="46sp" android:textStyle="bold" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/subtitle" android:textColor="#5A3210"
+        android:textSize="16sp" android:layout_marginBottom="12dp" />
+
+    <Button android:id="@+id/btnPlay" android:layout_width="240dp"
+        android:layout_height="wrap_content" android:text="Jouer" />
+    <Button android:id="@+id/btnReset" android:layout_width="240dp"
+        android:layout_height="wrap_content" android:text="Réinitialiser la progression" />
+    <Button android:id="@+id/btnQuit" android:layout_width="240dp"
+        android:layout_height="wrap_content" android:text="Quitter" />
+</LinearLayout>
