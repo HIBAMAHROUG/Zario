@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"amine"
+display_name = "Amine"
+unlock_episode = 16
+ability_id = &"time_shield"
+ability_label = "Bouclier"
+ability_description = "Active une protection contre les ennemis pendant 1,8 s. Recharge : 3 s."
+visual_key = &"amine"
+action_cooldown_seconds = 3.0
+ability_duration_seconds = 1.8
+invulnerability_seconds = 1.8

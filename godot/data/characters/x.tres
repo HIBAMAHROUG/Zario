@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"x"
+display_name = "X"
+unlock_episode = 6
+ability_id = &"invulnerable_dash"
+ability_label = "Dash"
+ability_description = "Se deplace plus vite et execute un dash invulnerable. Recharge : 1 s."
+visual_key = &"x"
+action_cooldown_seconds = 1.0
+move_speed_multiplier = 1.25
+dash_duration_seconds = 0.2
+invulnerability_seconds = 0.35

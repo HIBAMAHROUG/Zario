@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"boxer"
+display_name = "Le Boxeur"
+unlock_episode = 9
+ability_id = &"block_breaking_punch"
+ability_label = "Poing"
+ability_description = "Frappe les ennemis et detruit les briques a proximite. Recharge : 0,45 s."
+visual_key = &"boxer"
+action_cooldown_seconds = 0.45
+ability_duration_seconds = 0.18
+breaks_blocks = true

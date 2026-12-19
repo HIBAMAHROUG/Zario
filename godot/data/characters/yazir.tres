@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"yazir"
+display_name = "Yazir"
+unlock_episode = 3
+ability_id = &"super_jump"
+ability_label = "Bond"
+ability_description = "Saute plus haut, double-saut et effectue un bond special. Recharge : 1,2 s."
+visual_key = &"yazir"
+action_cooldown_seconds = 1.2
+jump_multiplier = 1.12
+extra_jumps = 1

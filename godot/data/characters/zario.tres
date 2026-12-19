@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"zario"
+display_name = "Zario"
+unlock_episode = 1
+ability_id = &"stone_projectile"
+ability_label = "Pierre"
+ability_description = "Lance une pierre qui inflige un point de degat. Recharge : 0,45 s."
+visual_key = &"zario"
+action_cooldown_seconds = 0.45
+projectile_speed = 12.0

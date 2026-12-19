@@ -10,3 +10,10 @@
 app/build/
 *.jks
 *.keystore
+godot/.godot/
+godot/android/build/
+godot/android/.gradle/
+godot/exported/
+godot/*.apk
+godot/*.aab
+godot/*.obb

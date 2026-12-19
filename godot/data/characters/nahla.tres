@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"nahla"
+display_name = "Nahla"
+unlock_episode = 14
+ability_id = &"flame_projectile"
+ability_label = "Flamme"
+ability_description = "Tire un projectile de flamme rapide. Recharge : 0,28 s."
+visual_key = &"nahla"
+action_cooldown_seconds = 0.28
+projectile_speed = 14.0

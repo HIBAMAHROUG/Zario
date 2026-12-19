@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"samira"
+display_name = "Samira"
+unlock_episode = 18
+ability_id = &"hammer_strike"
+ability_label = "Marteau"
+ability_description = "Effectue une attaque de melee qui detruit les briques. Recharge : 0,7 s."
+visual_key = &"samira"
+action_cooldown_seconds = 0.7
+ability_duration_seconds = 0.28
+breaks_blocks = true

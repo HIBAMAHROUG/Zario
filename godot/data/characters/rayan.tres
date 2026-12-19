@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"rayan"
+display_name = "Rayan"
+unlock_episode = 20
+ability_id = &"lightning_dash"
+ability_label = "Eclair"
+ability_description = "Effectue un dash rapide et mobile avec une courte invulnerabilite. Recharge : 0,75 s."
+visual_key = &"rayan"
+action_cooldown_seconds = 0.75
+dash_duration_seconds = 0.32
+invulnerability_seconds = 0.5

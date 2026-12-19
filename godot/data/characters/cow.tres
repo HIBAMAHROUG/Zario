@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/character_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"cow"
+display_name = "La Vache"
+unlock_episode = 12
+ability_id = &"solid_form"
+ability_label = "Solide"
+ability_description = "Se solidifie, devient invulnerable et bloque les tirs pendant 2 s. Recharge : 3,5 s."
+visual_key = &"cow"
+action_cooldown_seconds = 3.5
+ability_duration_seconds = 2.0
+blocks_hostile_projectiles = true
