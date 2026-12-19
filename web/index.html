@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Zario</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1d1210">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+<div id="wrap">
+<canvas id="c" width="608" height="352"></canvas>
+<div id="ov"><h1 id="ti">ZARIO</h1><p id="su"></p>
+<div class="row" id="sel"><button class="sm" id="pv">◀</button><span id="epn"></span><button class="sm" id="nx">▶</button></div>
+<button class="big" id="go">Jouer</button></div>
+</div>
+<div id="ctl"><div class="pad"><button class="b" data-k="l">◀</button><button class="b" data-k="r">▶</button></div><button class="b j" data-k="j">A</button></div>
+<script src="js/game.js"></script>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js"))</script>
+</body>
+</html>
